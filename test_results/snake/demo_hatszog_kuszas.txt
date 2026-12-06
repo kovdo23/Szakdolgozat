@@ -1,0 +1,12 @@
+Jatekos 1 kigyoi (lepes elott):
+- Kigyo ID: 1 | Hossz: 4
+  Mezok: 4 1 2 8 
+  Fejek (Valid): 4 8 
+-----------------------
+Kigyo ID: 1 | Fej: 4 | Nyak: 1 | Farok: 8
+Celmezo: 24
+>> SIKERES LEPES (Step)!
+
+Jatekos 1 kigyoi (lepes utan):- Kigyo ID: 1 | Hossz: 4
+  Mezok: 24 4 1 2 
+  Fejek (Valid): 24 2 

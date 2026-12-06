@@ -1,0 +1,36 @@
+LERAKASI FAZIS - AUTOMATIKUS TESZTEK
+
+1. TESZT: Lapszomszed es Utkozes
+  1. lepes: player1 letesz egy izt az 1-es mezore -> SIKERES
+  2. lepes: plyaer2 letesz egy izt az 1-es mezore -> BLOKKOLVA (Foglalt)
+  3. lepes: player2 letesz egy izt a 2-es mezore -> BLOKKOLVA (lapszomszed)
+
+2. TESZT: Alakzat engedelyezese a lerakasnal (hurok/y)
+  player2 meglevo kigyoja: 31, 32, 34
+  lepes a 33-as mezore (hurok/Y) -> SIKERES (Engedelyezve)
+
+3.TESZT: Anatomiai halmazok generalasa
+  Kigyo ID: 1 (Hossz: 3)
+    Mezok:  31 32 34 
+    Valid Paths Count: 2
+  Eredmeny: HELYES
+
+4. TESZT: Otszog-erintes oroklodese
+  player1 osszeolvadt kigyoja (8, 7)
+  Otszoget erint: IGEN
+
+5. TESZT: Hosszak ellenorzese
+  plaer 1 kigyo hosszak: 1, 2, 3, 4: 
+ {1}, {13, 14}, {25, 26, 28}, {37, 38, 40, 22}
+  Ellenorzes: SZABALYOS
+
+  player 2 kigyo hosszak: 1, 1, 4, 4: 
+ {67}, {55}, {43, 44, 46, 11}, {31, 32, 34, 53}
+  Ellenorzes: SZABALYTALAN
+
+6. TESZT: Egyenesseg ellenorzese
+  player 1 kigyo hosszak: 1, 2, 3, 4, DE a 4-es kigyo Y-alaku!
+ {1}, {13, 14}, {25, 26, 28}, {37, 38, 40, 41}
+  Ellenorzes: SZABALYTALAN (Helyesen kiszurte az elagazast)
+
+TESZTEK BEFEJEZVE.

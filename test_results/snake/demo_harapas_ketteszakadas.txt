@@ -1,0 +1,25 @@
+Jatekos 1 kigyoi (lepes elott):
+- Kigyo ID: 1 | Hossz: 4
+  Mezok: 5 32 31 34 
+  Fejek (Valid): 5 34 
+Jatekos 2 kigyoi (lepes elott):
+- Kigyo ID: 2 | Hossz: 5
+  Mezok: 25 26 4 1 2 
+  Fejek (Valid): 25 2 
+-----------------------
+Jatekos 1 | Kigyo ID: 1 | Fej: 5 | Nyak: 32 | Farok: 34
+Celmezo: 4 (ellenseges iz)
+>> HARAPAS! SIKERES LEPES!
+
+Allapot a lepes utan:
+Jatekos 1 kigyoi:
+- Kigyo ID: 1 | Hossz: 4
+  Mezok: 4 5 32 31 
+  Fejek (Valid): 4 31 
+Jatekos 2 kigyoi (ketteszakadas utan):
+- Kigyo ID: 2 | Hossz: 2
+  Mezok: 1 2 
+  Fejek (Valid): 1 2 
+- Kigyo ID: 3 | Hossz: 2
+  Mezok: 25 26 
+  Fejek (Valid): 25 26 

@@ -1,0 +1,12 @@
+Szabalyos lepesek a kezdopoziciobol (FEHER):
+Babu: FLAG Mezon: 1 -> Lehetseges celpontok: 2 3 4 5 6 
+Babu: BISHOP Mezon: 2 -> Lehetseges celpontok: 1 7 15 18 34 36 38 40 45 55 68 
+Babu: BISHOP Mezon: 3 -> Lehetseges celpontok: 1 10 12 13 21 24 39 49 62 64 72 
+Babu: BISHOP Mezon: 4 -> Lehetseges celpontok: 1 16 18 19 27 30 43 56 58 63 71 
+Babu: BISHOP Mezon: 5 -> Lehetseges celpontok: 1 22 24 25 33 36 37 50 52 57 70 
+Babu: BISHOP Mezon: 6 -> Lehetseges celpontok: 1 9 12 28 30 31 44 46 51 61 69 
+Babu: ROOK Mezon: 8 -> Lehetseges celpontok: 7 9 12 15 16 31 36 37 41 49 52 
+Babu: ROOK Mezon: 14 -> Lehetseges celpontok: 7 12 13 15 18 21 22 43 46 61 65 
+Babu: ROOK Mezon: 20 -> Lehetseges celpontok: 13 18 19 21 24 27 28 37 40 55 59 
+Babu: ROOK Mezon: 26 -> Lehetseges celpontok: 19 24 25 27 30 33 34 49 53 61 64 
+Babu: ROOK Mezon: 32 -> Lehetseges celpontok: 9 10 25 30 31 33 36 43 47 55 58 

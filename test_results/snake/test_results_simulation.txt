@@ -1,0 +1,126 @@
+TELJES RANDOM JATSZMA SZIMULACIO
+================================
+
+1. lepes: FEHER [MOZGAS] 14 -> 2 (OSSZEOLVADAS)
+2. lepes: FEKETE [MOZGAS] 55 -> 57 (OSSZEOLVADAS)
+3. lepes: FEHER [MOZGAS] 28 -> 29
+4. lepes: FEKETE [MOZGAS] 32 -> 5
+5. lepes: FEHER [MOZGAS] 38 -> 72
+6. lepes: FEKETE [MOZGAS] 53 -> 52
+7. lepes: FEHER [MOZGAS] 1 -> 6
+8. lepes: FEKETE [MOZGAS] 44 -> 48
+9. lepes: FEHER [MOZGAS] 72 -> 68
+10. lepes: FEKETE [MOZGAS] 52 -> 49
+11. lepes: FEHER [MOZGAS] 29 -> 58
+12. lepes: FEKETE [MOZGAS] 46 -> 15
+13. lepes: FEHER [MOZGAS] 2 -> 12
+14. lepes: FEKETE [MOZGAS] 49 -> 50
+15. lepes: FEHER [MOZGAS] 58 -> 59
+16. lepes: FEKETE [MOZGAS] 50 -> 51
+17. lepes: FEHER [MOZGAS] 25 -> 26
+18. lepes: FEKETE [MOZGAS] 51 -> 47 (OSSZEOLVADAS)
+19. lepes: FEHER [MOZGAS] 68 -> 69
+20. lepes: FEKETE [MOZGAS] 15 -> 16
+21. lepes: FEHER [MOZGAS] 26 -> 4 (OSSZEOLVADAS)
+22. lepes: FEKETE [MOZGAS] 34 -> 58
+23. lepes: FEHER [MOZGAS] 37 -> 41
+24. lepes: FEKETE [MOZGAS] 58 -> 29
+25. lepes: FEHER [MOZGAS] 25 -> 29 (HARAPAS)
+26. lepes: FEKETE [MOZGAS] 58 -> 55
+27. lepes: FEHER [MOZGAS] 68 -> 69
+28. lepes: FEKETE [MOZGAS] 46 -> 15
+29. lepes: FEHER [MOZGAS] 69 -> 44
+30. lepes: FEKETE [MOZGAS] 57 -> 34
+31. lepes: FEHER [MOZGAS] 29 -> 28
+32. lepes: FEKETE [MOZGAS] 15 -> 16
+33. lepes: FEHER [MOZGAS] 37 -> 39
+34. lepes: FEKETE [MOZGAS] 34 -> 33
+35. lepes: FEHER [MOZGAS] 39 -> 65
+36. lepes: FEKETE [MOZGAS] 33 -> 31
+37. lepes: FEHER [MOZGAS] 38 -> 72
+38. lepes: FEKETE [MOZGAS] 31 -> 32
+39. lepes: FEHER [MOZGAS] 2 -> 12
+40. lepes: FEKETE [MOZGAS] 32 -> 36
+41. lepes: FEHER [MOZGAS] 25 -> 28
+42. lepes: FEKETE [MOZGAS] 46 -> 43
+43. lepes: FEHER [MOZGAS] 2 -> 3
+44. lepes: FEKETE [MOZGAS] 43 -> 44
+45. lepes: FEHER [MOZGAS] 39 -> 40
+46. lepes: FEKETE [MOZGAS] 31 -> 35
+47. lepes: FEHER [MOZGAS] 1 -> 6
+48. lepes: FEKETE [MOZGAS] 43 -> 44
+49. lepes: FEHER [MOZGAS] 6 -> 2
+50. lepes: FEKETE [MOZGAS] 44 -> 68 (OSSZEOLVADAS)
+51. lepes: FEHER [MOZGAS] 25 -> 30
+52. lepes: FEKETE [MOZGAS] 34 -> 35
+53. lepes: FEHER [MOZGAS] 2 -> 6
+54. lepes: FEKETE [MOZGAS] 35 -> 34
+55. lepes: FEHER [MOZGAS] 40 -> 41
+56. lepes: FEKETE [MOZGAS] 67 -> 69
+57. lepes: FEHER [MOZGAS] 6 -> 5
+58. lepes: FEKETE [MOZGAS] 67 -> 72 (HARAPAS)
+59. lepes: FEHER [MOZGAS] 1 -> 6
+60. lepes: FEKETE [MOZGAS] 49 -> 54
+61. lepes: FEHER [MOZGAS] 25 -> 27
+62. lepes: FEKETE [MOZGAS] 67 -> 71
+63. lepes: FEHER [MOZGAS] 41 -> 42
+64. lepes: FEKETE [MOZGAS] 49 -> 54
+65. lepes: FEHER [MOZGAS] 37 -> 41
+66. lepes: FEKETE [MOZGAS] 54 -> 50
+67. lepes: FEHER [MOZGAS] 38 -> 42
+68. lepes: FEKETE [MOZGAS] 67 -> 72
+69. lepes: FEHER [MOZGAS] 37 -> 39
+70. lepes: FEKETE [MOZGAS] 72 -> 38
+71. lepes: FEHER [MOZGAS] 41 -> 16
+72. lepes: FEKETE [MOZGAS] 50 -> 70
+73. lepes: FEHER [MOZGAS] 1 -> 3
+74. lepes: FEKETE [MOZGAS] 67 -> 69
+75. lepes: FEHER [MOZGAS] 3 -> 2
+76. lepes: FEKETE [MOZGAS] 51 -> 10
+77. lepes: FEHER [MOZGAS] 37 -> 39
+78. lepes: FEKETE [MOZGAS] 43 -> 48
+79. lepes: FEHER [MOZGAS] 39 -> 40
+80. lepes: FEKETE [MOZGAS] 44 -> 45
+81. lepes: FEHER [MOZGAS] 25 -> 29
+82. lepes: FEKETE [MOZGAS] 45 -> 41 (HARAPAS)
+83. lepes: FEHER [MOZGAS] 29 -> 28
+84. lepes: FEKETE [MOZGAS] 41 -> 42
+85. lepes: FEHER [MOZGAS] 40 -> 39
+86. lepes: FEKETE [MOZGAS] 67 -> 71
+87. lepes: FEHER [MOZGAS] 2 -> 14
+88. lepes: FEKETE [MOZGAS] 71 -> 60
+89. lepes: FEHER [MOZGAS] 14 -> 12
+90. lepes: FEKETE [MOZGAS] 43 -> 45
+91. lepes: FEHER [MOZGAS] 39 -> 40
+92. lepes: FEKETE [MOZGAS] 45 -> 41
+93. lepes: FEHER [MOZGAS] 25 -> 28
+94. lepes: FEKETE [MOZGAS] 67 -> 70
+95. lepes: FEHER [MOZGAS] 28 -> 63
+96. lepes: FEKETE [MOZGAS] 45 -> 41
+97. lepes: FEHER [MOZGAS] 37 -> 38
+98. lepes: FEKETE [MOZGAS] 41 -> 40
+99. lepes: FEHER [MOZGAS] 38 -> 39
+100. lepes: FEKETE [MOZGAS] 51 -> 49
+101. lepes: FEHER [MOZGAS] 63 -> 59
+102. lepes: FEKETE [MOZGAS] 49 -> 52
+103. lepes: FEHER [MOZGAS] 59 -> 63
+104. lepes: FEKETE [MOZGAS] 41 -> 40
+105. lepes: FEHER [MOZGAS] 37 -> 38
+106. lepes: FEKETE [MOZGAS] 49 -> 53
+107. lepes: FEHER [MOZGAS] 37 -> 41 (HARAPAS)
+108. lepes: FEKETE [MOZGAS] 45 -> 41 (HARAPAS)
+109. lepes: FEHER [MOZGAS] 6 -> 8
+110. lepes: FEKETE [MOZGAS] 41 -> 40
+111. lepes: FEHER [MOZGAS] 8 -> 2
+112. lepes: FEKETE [MOZGAS] 40 -> 37 (HARAPAS)
+113. lepes: FEHER [MOZGAS] 28 -> 63
+114. lepes: FEKETE [MOZGAS] 50 -> 51
+115. lepes: FEHER [MOZGAS] 63 -> 62
+116. lepes: FEKETE [MOZGAS] 70 -> 67
+117. lepes: FEHER [MOZGAS] 62 -> 60
+118. lepes: FEKETE [MOZGAS] 67 -> 71
+
+=======================================
+>>> JATEK VEGE (118. kor)! <<<
+GYOZTES: FEKETE
+=======================================

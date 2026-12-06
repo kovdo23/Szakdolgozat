@@ -1,0 +1,21 @@
+Kiindulo allapot (fuzio elott):
+- Kigyo ID: 1 | Hossz: 2
+  Mezok: 23 24 
+  Fejek (Valid): 23 24 
+- Kigyo ID: 2 | Hossz: 4
+  Mezok: 2 1 5 32 
+  Fejek (Valid): 2 32 
+-----------------------
+1. Lepes: Kigyo ID: 1 (24 -> 4), fuzio a {2, 1, 5, 32} kigyoval
+Allapot fuzio utan (Y-elagazas):
+- Kigyo ID: 1 | Hossz: 6 | [ANOMALIA]
+  Mezok: 4 24 2 1 5 32 
+  Fejek (Valid): Nincs (Y-elagazas)
+
+2. Lepes: normal lepesi kiserlet anomaliaval (32 -> 31):
+>> BLOKKOLVA! Kotelezo izeltavolitas szukseges.
+
+3. Lepes: Izeltavolitas: healAnomaly(2) (gyogyulas):
+- Kigyo ID: 1 | Hossz: 5
+  Mezok: 1 4 5 24 32 
+  Fejek (Valid): 24 32 

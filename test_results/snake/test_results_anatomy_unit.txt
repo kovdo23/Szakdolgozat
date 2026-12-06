@@ -1,0 +1,7 @@
+DFS HAMILTON-UT ES ANATOMIA - UNIT TESZT
+Vizsgalt reszgraf: {1, 2, 3, 4}
+Fej, Nyak, Farok kombinaciok (12 db):
+
+Fej:     1   1   2   2   2   2   3   3   4   4   4   4
+Nyak:    2   4   1   1   3   3   2   4   1   1   3   3
+Farok:   4   2   3   4   1   4   4   2   2   3   1   2

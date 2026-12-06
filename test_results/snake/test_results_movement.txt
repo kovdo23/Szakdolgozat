@@ -1,0 +1,46 @@
+MOZGASI FAZIS - AUTOMATIKUS TESZTEK
+===================================
+
+1. TESZT: HATSZOGROL VALO MOZGAS (BICCENTES ES KUSZAS)
+  Kezdo kigyo: {4, 1, 2, 8} (Fej: 4, Nyak: 1, Farok: 8)
+  [HELYTELEN] Iranytalan lepes (4 -> 20): Blokkolva (HELYES)
+  [HELYTELEN] Kozepso izrol lepes (2 -> 6): Blokkolva (HELYES)
+  [HELYES] Biccentes hatszogrol (4 -> 5): SIKERES
+  [HELYES] Kuszas hatszogrol (5 -> 30): SIKERES
+  Vegso mezok: 30 5 1 2 (Vart: 30, 5, 1, 2)
+
+2. TESZT: OTSZOGROL VALO MOZGAS (KUSZAS)
+  Kezdo kigyo: {1, 2, 8, 9} (Fej: 1 [otszog], Nyak: 2, Farok: 9)
+  [HELYTELEN] Visszalepes nyakra (1 -> 2): Blokkolva (Helyes)
+  [HELYTELEN] Nem szomszedos mezore (1 -> 14): Blokkolva (Helyes)
+  [HELYES] Kuszas otszogrol (1 -> 6): SIKERES
+  Vegso mezok: 6 1 2 8 (Vart: 6, 1, 2, 8)
+
+3. TESZT: LEPES SAJAT FOGLALT MEZORE
+  Kezdo kigyo: {1, 2, 3, 4} 
+  [HELYTELEN] Sajat foglalt mezore lepes (4 -> 1): BLOKKOLVA (Helyes)
+
+4. TESZT: OSSZEOLVADAS (FUZIO) MOZGAS KOZBEN
+  Kezdetben: Kigyo [A]: {1, 6}, Kigyo [B]: {13, 14}. Kigyok szama: 2
+  [HELYES] Lepes es osszeolvadas (1 -> 2, szomszedos 14-gyel): SIKERES
+  Kigyok szama fuzio utan: 1 (Vart: 1)
+
+5. TESZT: HARAPAS (MEGROVIDULES ES KETTESZAKADAS)
+  Kezdo kigyo [Player1]: {5, 32, 31, 34} (Fej: 5 [hatszog], Nyak: 32, Farok: 34)
+  Kezdo kigyo [Player2]: {25, 26, 4, 2, 1} 
+  [HELYES] Harapas kozepen (5 -> 4): SIKERES
+  Player2 kigyoina szama ketteszakadas utan: 2 (Vart: 2 -> {25,26} es {1,2})
+  [HELYES] Harapas vegponton (4 -> 1): SIKERES
+
+6. TESZT: ANOMALIA OSSZEOLVADASSAL ES GYOGYITAS
+  [HELYES] Anomalia letrejott osszeolvadassal (24 -> 4): IGEN (Helyes)
+  [HELYTELEN] Mozgas anomalia alatt: BLOKKOLVA (Helyes)
+  [HELYTELEN VAGAS] 8-as levagasa utan anomalia maradt: IGEN (Helyes)
+  [HELYES VAGAS] 2-es levagasa utan meggyogyult: IGEN (Sikeres)
+
+7. TESZT: ANOMALIA GENERALAS HARAPASSAL
+  Player2 anomalia harapas elott: NEM (Helyes)
+  [HELYES] Player1 beleharap a 6-osba (8 -> 6): HIBA
+  Player2 anomalia harapas utan: NEM (Hiba)
+
+OSSZES MOZGASI TESZT BEFEJEZVE.

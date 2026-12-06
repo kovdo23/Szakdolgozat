@@ -1,0 +1,12 @@
+TELJES RANDOM JATSZMA SZIMULACIO
+1. lepes: FEHER [ROOK] 26 -> 27
+2. lepes: FEKETE [BISHOP] 72 -> 39
+3. lepes: FEHER [ROOK] 8 -> 7
+4. lepes: FEKETE [BISHOP] 71 -> 55
+5. lepes: FEHER [ROOK] 27 -> 23
+6. lepes: FEKETE [ROOK] 56 -> 72
+7. lepes: FEHER [BISHOP] 4 -> 43
+8. lepes: FEKETE [ROOK] 44 -> 16
+9. lepes: FEHER [BISHOP] 6 -> 44
+10. lepes: FEKETE [FLAG] 67 -> 69 (ZASZLO CSERE)
+11. lepes: FEHER [BISHOP] 43 -> 69 (!!! ZASZLO UTES - GYOZELEM !!!)
