@@ -1,6 +1,6 @@
 # Fullerén Játékmotor (C++)
 
-72 mezős fullerén topológiára épülő, gráfalapú C++ játékmotor a Fullerén Sakk és a Fullerén Kígyó játékokhoz (PPKE ITK szakdolgozat).
+72 mezős fullerén topológiára épülő, gráfalapú C++ játékmotor a Fullerén Sakk és a Fullerén Kígyó játékokhoz.
 
 ## Könyvtárstruktúra
 
